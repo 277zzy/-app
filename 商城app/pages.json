@@ -1,0 +1,89 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "\u5546\u57ce\u9996\u9875"
+			}
+		},
+		{
+			"path": "pages/category/category",
+			"style": {
+				"navigationBarTitleText": "\u5546\u54c1\u5206\u7c7b"
+			}
+		},
+		{
+			"path": "pages/cart/cart",
+			"style": {
+				"navigationBarTitleText": "\u8d2d\u7269\u8f66"
+			}
+		},
+		{
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "\u6211\u7684"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "\u767b\u5f55"
+			}
+		},
+		{
+			"path": "pages/product/detail",
+			"style": {
+				"navigationBarTitleText": "\u5546\u54c1\u8be6\u60c5"
+			}
+		},
+		{
+			"path": "pages/order/confirm",
+			"style": {
+				"navigationBarTitleText": "\u786e\u8ba4\u8ba2\u5355"
+			}
+		},
+		{
+			"path": "pages/order/list",
+			"style": {
+				"navigationBarTitleText": "\u6211\u7684\u8ba2\u5355"
+			}
+		},
+		{
+			"path": "pages/address/list",
+			"style": {
+				"navigationBarTitleText": "\u6536\u8d27\u5730\u5740"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "\u5546\u57ceApp",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#f6f7f9"
+	},
+	"tabBar": {
+		"color": "#666666",
+		"selectedColor": "#e54d42",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "\u9996\u9875"
+			},
+			{
+				"pagePath": "pages/category/category",
+				"text": "\u5206\u7c7b"
+			},
+			{
+				"pagePath": "pages/cart/cart",
+				"text": "\u8d2d\u7269\u8f66"
+			},
+			{
+				"pagePath": "pages/user/user",
+				"text": "\u6211\u7684"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}
